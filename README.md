@@ -20,10 +20,7 @@ Most of my recent firmware and silicon work is proprietary / under NDA. The publ
 
 ## Selected open source
 
-- **[libriak-c](https://github.com/arthurtumanyan/libriak-c)** — curl-based Riak client library in ANSI C
-- **[SquidShell](https://github.com/arthurtumanyan/SquidShell)** — remote-control console for the Squid web cache
-- **[squid-3.0-stable1-shaga](https://github.com/arthurtumanyan/squid-3.0-stable1-shaga)** — Squid build with MySQL-backed access logging
-- **[pptp_ldap_simple](https://github.com/arthurtumanyan/pptp_ldap_simple)** — PAP authentication plugin over LDAP
+See pinned repos (and not only)
 
 Long-time contributor to the **Squid Web Cache** project (Armenian localization and third-party auth/redirector helpers).
 
