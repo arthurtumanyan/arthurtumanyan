@@ -8,7 +8,7 @@ Most of my recent firmware and silicon work is proprietary / under NDA. The publ
 
 ## What I work on
 
-- **Firmware & embedded** — STM32, ESP32, ATmega, RP2040/RP2350; bare-metal and RTOS; sensor and motor control
+- **Firmware & embedded** — STM32, ESP32, ATmega, RP2040/RP2350, Infineon Aurix; bare-metal and RTOS; sensor and motor control
 - **Low-level platform** — BIOS/UEFI (AMI, Insyde H2O), UEFI/EFI tooling, IPMI, board bring-up
 - **Kernel & virtualization** — Linux kernel and device drivers, QEMU device models, RISC-V, KVM/XEN
 - **Interconnects** — PCIe, RDMA, NVMe, SATA, SRIO, UART, CAN, I²C/SPI; multi-root PCIe complexes
